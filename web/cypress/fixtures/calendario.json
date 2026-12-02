@@ -1,0 +1,45 @@
+[
+    {
+        "data": "2026-08-26T03:00:00.000Z",
+        "dia": "26",
+        "mes": "AGO",
+        "ano": "2026",
+        "diaSemana": "Quarta"
+    },
+    {
+        "data": "2026-08-27T03:00:00.000Z",
+        "dia": "27",
+        "mes": "AGO",
+        "ano": "2026",
+        "diaSemana": "Quinta"
+    },
+    {
+        "data": "2026-08-28T03:00:00.000Z",
+        "dia": "28",
+        "mes": "AGO",
+        "ano": "2026",
+        "diaSemana": "Sexta"
+    },
+    {
+        "data": "2026-08-29T03:00:00.000Z",
+        "dia": "29",
+        "mes": "AGO",
+        "ano": "2026",
+        "diaSemana": "Sábado"
+    },
+    {
+        "data": "2026-08-31T03:00:00.000Z",
+        "dia": "31",
+        "mes": "AGO",
+        "ano": "2026",
+        "diaSemana": "Segunda"
+    },
+    {
+        "data": "2026-09-01T03:00:00.000Z",
+        "dia": "01",
+        "mes": "SET",
+        "ano": "2026",
+        "diaSemana": "Terça"
+    }
+    
+]

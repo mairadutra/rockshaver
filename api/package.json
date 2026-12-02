@@ -1,0 +1,17 @@
+{
+  "name": "api",
+  "packageManager": "yarn@4.18.1",
+  "devDependencies": {
+    "@cypress/webpack-batteries-included-preprocessor": "^5.0.0",
+    "@cypress/webpack-preprocessor": "^8.0.0",
+    "bson": "^7.3.3",
+    "cypress": "^16.2.0",
+    "cypress-mongodb": "^7.0.0",
+    "dotenv": "^18.0.9",
+    "mongoose": "^9.12.2",
+    "webpack": "^5.112.2"
+  },
+  "dependencies": {
+    "cypress-plugin-api": "^2.12.3"
+  }
+}

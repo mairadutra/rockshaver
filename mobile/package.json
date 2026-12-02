@@ -1,0 +1,12 @@
+{
+  "name": "mobile",
+  "packageManager": "yarn@4.18.1",
+  "devDependencies": {
+    "@cypress/webpack-batteries-included-preprocessor": "^5.0.0",
+    "@cypress/webpack-preprocessor": "^8.0.0",
+    "bson": "^7.3.3",
+    "cypress": "^16.1.0",
+    "cypress-mongodb": "^7.0.0",
+    "dotenv": "^18.0.4"
+  }
+}
