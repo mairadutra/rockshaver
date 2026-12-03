@@ -20,14 +20,18 @@ pipeline {
         stage('Testes no Frontend (Mobile)') {
             steps {
                 dir('mobile'){
-                    sh 'echo teste'
+                    sh 'yarn install --immutable'
+                    sh 'yarn cypress install'
+                    sh 'yarn cypress run'
                 }
             }
         }
         stage('Testes no Frontend (web)') {
             steps {
-                dir('mobile'){
-                    sh 'echo teste'
+                dir('web'){
+                    sh 'yarn install --immutable'
+                    sh 'yarn cypress install'
+                    sh 'yarn cypress run'
                 }
             }
         }
