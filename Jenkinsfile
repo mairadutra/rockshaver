@@ -9,9 +9,10 @@ pipeline {
         stage('Testes no Backend') {
             steps {
                 dir('api'){
-                    sh 'npm install'
-                    sh 'npx cypress install --force'
-                    sh 'npx cypress run'
+                    sh 'corepack enable'
+                    sh 'yarn install --immutable'
+                    sh 'yarn cypress install'
+                    sh 'yarn cypress run'
                 }
             }
         }
