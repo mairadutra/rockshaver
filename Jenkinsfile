@@ -1,6 +1,6 @@
 pipeline {
     agent {
-        docker { image 'cypress/broswsers:lasted' }
+        docker { image 'cypress/browsers:latest' }
     }
     stages {
         stage('Testes no Backend') {
