@@ -1,7 +1,7 @@
 pipeline {
     agent {
         docker { 
-            image 'cypress/browsers:latest' 
+            image 'cypress/browsers:22.15.0' 
             args '-u root --network rockshaver_skynet'
             }
     }
@@ -22,7 +22,7 @@ pipeline {
                 dir('mobile'){
                     sh 'yarn install --immutable'
                     sh 'yarn cypress install'
-                    sh 'yarn cypress run'
+                    sh 'yarn cypress run --browser chrome'
                 }
             }
         }
@@ -31,7 +31,7 @@ pipeline {
                 dir('web'){
                     sh 'yarn install --immutable'
                     sh 'yarn cypress install'
-                    sh 'yarn cypress run'
+                    sh 'yarn cypress run --browser chrome'
                 }
             }
         }
