@@ -1,0 +1,30 @@
+pipeline {
+    agent {
+        docker { image 'cypress/broswsers:lasted' }
+    }
+    stages {
+        stage('Testes no Backend') {
+            steps {
+                dir('api'){
+                    sh 'npm install'
+                    sh 'npx cypress install --force'
+                    sh 'npx cypress run'
+                }
+            }
+        }
+        stage('Testes no Frontend (Mobile)') {
+            steps {
+                dir('mobile'){
+                    sh 'echo teste'
+                }
+            }
+        }
+        stage('Testes no Frontend (web)') {
+            steps {
+                dir('mobile'){
+                    sh 'echo teste'
+                }
+            }
+        }
+    }
+}
